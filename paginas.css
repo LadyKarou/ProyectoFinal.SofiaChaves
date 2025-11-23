@@ -1,0 +1,202 @@
+/**************************************************************************************************************/
+/*Este es el archivo para los estilos del proyecto final
+Aquí se entregan los puntos 2 y 3 de los entregables. 
+Debes completar cada una de las secciones indicadas a continuación siguiendo las instrucciones dadas.
+*/
+/**************************************************************************************************************/
+
+/* 1) FUENTES
+- Elige 2 fuentes: una para PÁRRAFOS y otra para TÍTULOS.
+- Recomendación: simple/legible para párrafos; más llamativa para títulos.
+- Si usas Google Fonts, enlázala las fuentes en el <head> de tu HTML en la sección indicada y
+usa aquí exactamente los mismos nombres de familia.
+*/
+:root {
+    /*Aquí va la fuente principal para los PÁRRAFOS y demás textos.  
+    En vez de "Inter", debe colocar el nombre de la fuente elegida*/
+    --font-body: Helvetica, Arial, sans-serif;
+
+    /* Aquí va la fuente de TÍTULOS. 
+    En vez de "Roboto", debe colocar el nombre de la fuente elegida */
+    --font-heading: "Libre Caslon Text", serif;
+}
+
+/**************************************************************************************************************/
+
+/* 2) PALETA DE COLORES
+- Define tu primario, secundario y fondo.
+- Puedes usar HEX (#RRGGBB) o RGB (rgb(r,g,b)).
+- Añadimos también color de texto para buen contraste.
+*/
+:root {
+    --color-primary: #ad8661;
+    /* ← PRIMARIO */
+    --color-secondary: #cf9a69;
+    /* ← SECUNDARIO  */
+    --color-bg: #eae5db;
+    /* ← FONDO */
+    --color-text: #3f3b36;
+    /* ← TEXTO (ajusta si tu fondo es oscuro) */
+}
+
+/*************************************************************************************************************/
+
+/* 3) RESETEO BÁSICO Y TIPOGRAFÍA GLOBAL */
+/*Los siguientes estilos se dejan tal y como están.*/
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+/* Agrega estilos al body*/
+
+body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+/* Títulos usan la fuente de encabezados */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+    margin: 0 0 0.5em;
+}
+
+header {
+    text-align: center;
+    background-color: var(--color-primary);
+    color: white;
+    font-family: var(--font-heading);
+}
+
+nav {
+    margin: 0;
+    padding: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    font-size: 30px;
+    justify-content: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    outline: none;
+    color: inherit;
+    color: rgb(255, 255, 255);
+}
+
+nav ul li a:focus,
+nav ul li a:active {
+    outline: none;
+    border: none;
+}
+
+/*************************************************************************************************************/
+
+/* PAGINA DE "SOBRE MI" */
+
+.sobre-mi {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 40px;
+    align-items: start;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 40px;
+}
+
+/* columna fotos */
+.sm-fotos {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.sm-fotos img {
+    width: 250px;
+    height: 320px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 18px;
+    display: block;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* columna texto */
+.sb-texto h1 {
+    font-size: 100px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    font-family: var(--font-heading);
+}
+
+.sb-texto p {
+    font-size: 22px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    max-width: 520px;
+    /* para que no se haga tan ancho */
+}
+
+.sb-texto {
+    max-width: 600px;
+}
+
+/*************************************************************************************************************/
+
+/*Hobbies*/
+
+.hb-main {
+    text-align: center;
+    padding: 100px;
+}
+
+/*************************************************************************************************************/
+
+/*Influencias*/
+
+.if-main {
+    text-align: center;
+    padding: 100px;
+}
+
+/*************************************************************************************************************/
+
+/*Contacto*/
+
+.ct-main {
+    text-align: center;
+    padding: 100px;
+}
+
+/*************************************************************************************************************/
+
+footer {
+    background: var(--color-primary);
+    color: white;
+    text-align: center;
+}
+
+footer a img {
+    width: 35px;
+    height: 35px;
+    margin: 0 10px;
+}
